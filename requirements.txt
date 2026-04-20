@@ -1,0 +1,19 @@
+# Requisitos para um projeto básico de RPA
+# Inclui as principais bibliotecas para automação de processos
+
+# Automação de interface gráfica
+pyautogui
+# Manipulação de arquivos Excel
+openpyxl
+# Leitura de PDF
+PyPDF2
+# Web scraping e automação web
+selenium
+requests
+# Manipulação de dados
+pandas
+# Reconhecimento óptico de caracteres (OCR)
+pytesseract
+# Outras dependências úteis
+keyboard
+time
